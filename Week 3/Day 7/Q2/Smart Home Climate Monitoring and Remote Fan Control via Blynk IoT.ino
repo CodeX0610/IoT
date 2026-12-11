@@ -1,11 +1,11 @@
-#define BLYNK_TEMPLATE_ID "TMPL3jYYmKdmD"
-#define BLYNK_TEMPLATE_NAME "smart home automation"
-#define BLYNK_AUTH_TOKEN "LE5EOR_mhn1O0JHRJxsnPd1xJEU4Nmh0"
+#define BLYNK_TEMPLATE_ID ""
+#define BLYNK_TEMPLATE_NAME ""
+#define BLYNK_AUTH_TOKEN ""
 #include<WiFi.h>
 #include<BlynkSimpleEsp32.h>
 #include<DHT.h>
-char ssid[] = "Airtel_Asd";
-char pass[] = "Asd@1234";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 #define DHTPIN 4
 #define DHTTYPE DHT11
 #define Fan_PIN 2
