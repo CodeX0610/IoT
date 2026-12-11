@@ -1,13 +1,13 @@
-#define BLYNK_TEMPLATE_ID "TMPL3dpwuqJM5"
-#define BLYNK_TEMPLATE_NAME "smart gas leakage monitoring system"
-#define BLYNK_AUTH_TOKEN "IclqC-KRO69K7_gjLkdYLLy40-nFt3b1"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
-char ssid[] = "Airtel_Asd";
-char pass[] = "Asd@1234";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
