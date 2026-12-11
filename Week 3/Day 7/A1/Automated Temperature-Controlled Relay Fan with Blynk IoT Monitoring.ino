@@ -1,11 +1,11 @@
-#define BLYNK_TEMPLATE_ID "TMPL3dpwuqJM5"
-#define BLYNK_TEMPLATE_NAME "smart gas leakage monitoring system"
-#define BLYNK_AUTH_TOKEN "IclqC-KRO69K7_gjLkdYLLy40-nFt3b1"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #include<WiFi.h>
 #include<BlynkSimpleEsp32.h>
 #include<DHT.h>
-char ssid[] = "CirkitWifi";
-char pass[] = "";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 #define DHTPIN 4
 #define DHTTYPE DHT11
 #define RELAY_PIN 5
