@@ -1,11 +1,11 @@
-#define BLYNK_TEMPLATE_ID "TMPL3ihsEZr9k"
-#define BLYNK_TEMPLATE_NAME "AgriWeather Node"
-#define BLYNK_AUTH_TOKEN "wl3PQmPr0wN2fvGbz54I8tW9uMyG8jeW"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
 #include <DHT.h>
-char ssid[] = "";
-char pass[] = "Password";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_SSID";
 #define DHTPIN 4
 #define DHTTYPE DHT11
 #define SOIL_PIN 34
