@@ -1,8 +1,8 @@
 #include<WiFi.h>
 #include<HTTPClient.h>
-const char* ssid = "Wokwi-GUEST";
-const char* password = "";
-String apikey = "ENG663JGONC8PT64";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
+String apikey = "YOUR_THINGSPEAK_API_KEY";
 #define TRIG 5
 #define ECHO 18
 void setup() {
