@@ -5,7 +5,8 @@ float distance;
 void setup() {
     pinMode(trigPin, OUTPUT);
     pinMode(echoPin, INPUT);
-    Serial.begin(9600); }
+    Serial.begin(9600);
+}
 void loop() {
     digitalWrite(trigPin, LOW);
     delayMicroseconds(2);
@@ -17,7 +18,10 @@ void loop() {
         distance=duration*0.0343/2;
         Serial.print("Distance: ");
         Serial.print(distance);
-        Serial.println(" cm"); }
+        Serial.println(" cm");
+    }
     else {
-        Serial.println("No echo received"); }
-        delay(200); }
+        Serial.println("No echo received");
+    }
+        delay(200);
+}
