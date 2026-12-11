@@ -1,10 +1,10 @@
-#define BLYNK_TEMPLATE_ID "TMPL3jYYmKdmD"
-#define BLYNK_TEMPLATE_NAME "smart home automation"
-#define BLYNK_AUTH_TOKEN "LE5EOR_mhn1O0JHRJxsnPd1xJEU4Nmh0"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #include<WiFi.h>
 #include<BlynkSimpleEsp32.h>
-char ssid[] = "OnePlus Nord CE 2 Lite 5G";
-char pass[] = "Password";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 #define AC_BULB_PIN 2
 BLYNK_WRITE(V0) {
     int value = param.asInt();
