@@ -1,10 +1,10 @@
-#define BLYNK_TEMPLATE_ID "TMPL3dpwuqJM5"
-#define BLYNK_TEMPLATE_NAME "smart gas leakage monitoring system"
-#define BLYNK_AUTH_TOKEN "IclqC-KRO69K7_gjLkdYLLy40-nFt3b1"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 #include<WiFi.h>
 #include<BlynkSimpleEsp32.h>
-char ssid[] = "Airtel_Asd";
-char pass[] = "Asd@1234";
+char ssid[] = "YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 #define MQ2_PIN 34
 BlynkTimer timer;
 void sendSensor() {
